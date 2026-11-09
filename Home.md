@@ -5,15 +5,17 @@ Welcome to the Buzz Studios Film Archive! This long-term project has given a lon
 
 The development of this website was led by Ethan Ollins, the club president from 2023 to 2025. Having started as a personal project, the site became one of the club's chief marketing tools and distribution methods not long after its completion in mid-2023. The project now belongs to the organization as an official resource, and its maintenance and continued growth are vital.
 
-### Incumbent archive supervisor
+### Current Archive Supervisors
+Charles Martin
+
+
+### Past archive supervisors
 Ryan Li\
 2025-present\
 GT Class of 2026\
 Internal Vice President of Buzz Studios — 2025-2026\
 Historian of Buzz Studios — 2024\
 [Contact Here](mailto:ryan.ruiming.li@gmail.com)
-
-### Past archive supervisors
 Ethan Ollins\
 2023-2025\
 GT Class of 2025\
